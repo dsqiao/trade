@@ -4,7 +4,7 @@ const currentPrice = 0;
 const data = [ {
   month: '202612',
   trans: [
-    { day: 7, price: 658.3, number: 15, direction: BUY },
+    { day: 7, price: 658.3, number: 15, direction: BUY, fee: 1.06 },
   ]
 } ];
 
